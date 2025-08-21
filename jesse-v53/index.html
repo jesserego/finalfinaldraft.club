@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jesse Rego — Design Systems & Platform Design</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div id="site-bg" aria-hidden="true">
+    <div class="corner tl"></div>
+    <div class="corner tr"></div>
+    <div class="corner bl"></div>
+    <div class="corner br"></div>
+  </div>
+
+  <header>
+    <div class="nav container">
+      <div class="brand" id="brand">
+        <div class="logo" aria-hidden="true">J</div>
+        <div class="wordmark" aria-hidden="true"><span>esse&nbsp;Rego</span></div>
+      </div>
+      <div class="menu-icon" id="menuIcon">
+        <input class="menu-icon__cheeckbox" id="menuToggle" type="checkbox" aria-controls="menuPanel" aria-expanded="false" />
+        <div><span></span><span></span></div>
+      </div>
+      <div id="menuPanel" class="menu-overlay" aria-hidden="true">
+        <nav class="menu-panel" aria-label="Site">
+          <a href="#case-studies">Case Studies</a>
+          <a href="#what-i-do">What I do</a>
+          <a href="#archive">Archived Work</a>
+          <a href="#about">About</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container has-blob blob-a">
+      <div class="script-hello">Hello! I'm Jesse. I've spent the last 8 years specializing in</div>
+      <h1>Design Systems & Platform <span class="grad">Design</span></h1>
+      <p class="hero-sub">
+        I bridge Design Systems, UI frameworks, and platform engineering to ship implementable, scalable interfaces.<br />
+        I partner with product to turn patterns into roadmaps, align stakeholders, and unblock delivery across teams.<br />
+        My work connects components, tooling, and infrastructure so teams move faster with higher quality.
+      </p>
+    </section>
+
+    <!-- Case Studies -->
+    <section id="case-studies" class="case-studies container">
+      <div class="grid cs-grid">
+        <article class="cs card featured reveal">
+          <a class="cover" href="#" aria-label="View case study: DS & Platform UX"></a>
+          <div class="ph"></div><div class="shade"></div>
+          <div class="meta">
+            <h3>Design Systems & Platform UX — Org Up‑level</h3>
+            <p class="tiny">A strategic uplift of DS and Platform UX practices to improve cross‑functional velocity and quality.</p>
+          </div>
+        </article>
+        <article class="cs card two-col reveal">
+          <a class="cover" href="#" aria-label="View case study: Forms Framework"></a>
+          <div class="ph"></div><div class="shade"></div>
+          <div class="meta"><h3>Forms Framework</h3><p class="tiny">Re‑architecting high‑volume input experiences for scale, accessibility, and reuse across products.</p></div>
+        </article>
+        <article class="cs card two-col reveal">
+          <a class="cover" href="#" aria-label="View case study: Security"></a>
+          <div class="ph"></div><div class="shade"></div>
+          <div class="meta"><h3>Security</h3><p class="tiny">Hardening flows and components to align user experience with enterprise‑grade security needs.</p></div>
+        </article>
+        <article class="cs card two-col reveal">
+          <a class="cover" href="#" aria-label="View case study: Selective ML Prompts"></a>
+          <div class="ph"></div><div class="shade"></div>
+          <div class="meta"><h3>Selective (ML) Prompts</h3><p class="tiny">Guided prompting to reduce cognitive load and increase completion rates using ML‑driven context.</p></div>
+        </article>
+        <article class="cs card two-col reveal">
+          <a class="cover" href="#" aria-label="View case study: UI Library"></a>
+          <div class="ph"></div><div class="shade"></div>
+          <div class="meta"><h3>UI Library — Bespoke / Gen UI</h3><p class="tiny">Bridging design and build with implementable components so teams ship what can actually be built.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Running text -->
+    <section class="container" id="values">
+      <div class="values-rail" id="valuesRail" aria-label="Running statement">
+        <span class="w">At</span><span class="w">my</span><span class="w">core,</span><span class="w">I’m</span><span class="w">a</span><span class="w">systems</span><span class="w">thinker</span><span class="w">with</span><span class="w">a</span><span class="w">deep</span><span class="w">love</span><span class="w">for</span><span class="w">creativity.</span><span class="w">Whether</span><span class="w">I’m</span><span class="w">building</span><span class="w">a</span><span class="w">design</span><span class="w">system,</span><span class="w">mentoring</span><span class="w">designers,</span><span class="w">or</span><span class="w">prototyping</span><span class="w">future-forward</span><span class="w">features,</span><span class="w">I</span><span class="w">bring</span><span class="w">curiosity,</span><span class="w">integrity,</span><span class="w">and</span><span class="w">a</span><span class="w">desire</span><span class="w">to</span><span class="w">make</span><span class="w">the</span><span class="w">design</span><span class="w">practice</span><span class="w">stronger</span><span class="w">across</span><span class="w">the</span><span class="w">entire</span><span class="w">organization.</span>
+      </div>
+    </section>
+
+    <!-- What I do -->
+    <section id="what-i-do" class="whatido container">
+      <header class="services-header">
+        <h2>What I do</h2>
+      </header>
+      <div class="what-grid">
+        <article class="what-card reveal">
+          <h3>Platform <span class="swap" aria-hidden="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10M7 17h10M14 7l3 3-3 3M10 17l-3-3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span> Product</h3>
+          <p>Translate platform capabilities into product opportunities. Turn APIs, infra, and tooling into usable patterns that unlock quicker roadmaps, align stakeholders, and de-risk delivery.</p>
+          <div class="tags">
+            <span class="mini-tag">Platform UX</span><span class="mini-tag">Roadmapping</span><span class="mini-tag">Pattern Design</span><span class="mini-tag">Partnering</span>
+          </div>
+        </article>
+        <article class="what-card reveal">
+          <h3>Platform <span class="swap" aria-hidden="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10M7 17h10M14 7l3 3-3 3M10 17l-3-3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span> Design Systems</h3>
+          <p>Bridge platform primitives and component libraries so teams ship what can actually be built—consistent tokens, APIs, and accessibility from Figma to code.</p>
+          <div class="tags">
+            <span class="mini-tag">Tokens</span><span class="mini-tag">A11y</span><span class="mini-tag">APIs</span><span class="mini-tag">CI/CD</span>
+          </div>
+        </article>
+        <article class="what-card reveal">
+          <h3>Design Systems <span class="swap" aria-hidden="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10M7 17h10M14 7l3 3-3 3M10 17l-3-3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span> Product</h3>
+          <p>Convert patterns into roadmap value—prioritize components, docs, and tooling that shorten product cycles and remove repeated decision-making.</p>
+          <div class="tags">
+            <span class="mini-tag">Component Strategy</span><span class="mini-tag">Docs</span><span class="mini-tag">Kits</span><span class="mini-tag">Adoption</span>
+          </div>
+        </article>
+        <article class="what-card reveal">
+          <h3>Design Systems <span class="swap" aria-hidden="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10M7 17h10M14 7l3 3-3 3M10 17l-3-3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span> Platform</h3>
+          <p>Feed DS needs back into platform—performance, theming, internationalization, and build pipelines that scale across apps and orgs.</p>
+          <div class="tags">
+            <span class="mini-tag">Theming</span><span class="mini-tag">Perf</span><span class="mini-tag">i18n</span><span class="mini-tag">DX</span>
+          </div>
+        </article>
+        <article class="what-card reveal">
+          <h3>UX Education</h3>
+          <p>Mentor and teach—office hours, design critiques, and lightweight frameworks that help teams align on decisions and improve quality together.</p>
+          <div class="tags">
+            <span class="mini-tag">Mentorship</span><span class="mini-tag">Critique</span><span class="mini-tag">Guides</span><span class="mini-tag">Playbooks</span>
+          </div>
+        </article>
+        <article class="what-card reveal">
+          <h3>Extra UX</h3>
+          <p>Prototype concepts and bespoke moments—motion, micro-interactions, and experiments that push the craft and clarify direction before committing.</p>
+          <div class="tags">
+            <span class="mini-tag">Prototyping</span><span class="mini-tag">Motion</span><span class="mini-tag">Exploration</span><span class="mini-tag">Research</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Middle Text (100px above Archive) -->
+    <section class="container" id="pillars">
+      <div class="centered-callout" id="centerCallout">
+        <h3>Elevating ideas with bold teams.</h3>
+        <h3>Supporting Design Systems and Platform teams on their journey.</h3>
+      </div>
+    </section>
+
+    <!-- Archive -->
+    <section id="archive" class="archive container">
+      <header class="services-header">
+        <h2>Archived Work</h2>
+      </header>
+      <div class="archive-grid">
+        <a class="archive-card reveal" href="#" aria-label="View project"><h4>Customer Center Migration</h4></a>
+        <a class="archive-card reveal" href="#" aria-label="View project"><h4>Workday Pattern Library</h4></a>
+        <a class="archive-card reveal" href="#" aria-label="View project"><h4>IIR Case Routing</h4></a>
+        <a class="archive-card reveal" href="#" aria-label="View project"><h4>Selection Framework</h4></a>
+        <a class="archive-card reveal" href="#" aria-label="View project"><h4>MinuteMail</h4></a>
+        <a class="archive-card reveal" href="#" aria-label="View project"><h4>Sneaker Junky (Visual/Motion)</h4></a>
+        <a class="archive-card reveal" href="#" aria-label="View project"><h4>Scrubble</h4></a>
+        <a class="archive-card reveal" href="#" aria-label="View project"><h4>Let It Ride (NatGeo)</h4></a>
+        <a class="archive-card reveal" href="#" aria-label="View project"><h4>MrSketch</h4></a>
+        <a class="archive-card reveal" href="#" aria-label="View project"><h4>Video Stings</h4></a>
+      </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="about container">
+      <header class="services-header">
+        <h2>About Me</h2>
+      </header>
+      <p class="services-lead">The Archived Work section collects a range of past projects, experiments, and legacy initiatives that informed my current approach. While these pieces may predate recent systems and platform work, they show the evolution of craft, decision‑making, and the connective tissue between design systems, product, and engineering. Think of it as a museum wing—curated, honest, and useful context for how I build today.</p>
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="service-img" aria-hidden="true"></div>
+          <h3>AI Collaboration</h3>
+          <p>Exploring how AI can augment product teams—from ideation and research synthesis to component generation and interface behaviors—while preserving trust and quality.</p>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-img" aria-hidden="true"></div>
+          <h3>UX &amp; Interaction</h3>
+          <p>Designing intuitive flows and interaction patterns that reduce friction, improve task completion, and turn product goals into clear, testable experiences.</p>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-img" aria-hidden="true"></div>
+          <h3>Front End UI</h3>
+          <p>Turning design into code with scalable, accessible UI primitives—bridging Figma, component libraries, and engineering workflows for faster delivery.</p>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-img" aria-hidden="true"></div>
+          <h3>Motion</h3>
+          <p>Applying motion to set hierarchy, provide feedback, and guide focus—subtle, purposeful transitions that bring clarity to complex screens and states.</p>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-img" aria-hidden="true"></div>
+          <h3>Visual Design</h3>
+          <p>Crafting cohesive visual systems—type, color, grid, and iconography—that scale across surfaces while staying flexible for product needs.</p>
+        </article>
+      </div>
+
+      <!-- Awards (About sub-section) -->
+      <div class="awards" id="awards">
+        <div class="awards-layout">
+          <div class="awards-copy">
+            <div class="awards-intro">
+              <h6>We win awards. Let’s win one for you too.</h6>
+              <h6>Turn your vision into something everyone will notice.</h6>
+            </div>
+          </div>
+          <div class="awards-wall">
+            <div class="awards-grid" role="region" aria-label="Awards">
+              <!-- Column A -->
+              <div class="awards-mask">
+                <ul class="awards-stream">
+                  <li class="award"><div class="award-card hue-rose" aria-label="Award 1"></div></li>
+                  <li class="award"><div class="award-card hue-violet" aria-label="Award 2"></div></li>
+                  <li class="award"><div class="award-card hue-blue" aria-label="Award 3"></div></li>
+                  <li class="award"><div class="award-card hue-cyan" aria-label="Award 4"></div></li>
+                  <li class="award" aria-hidden="true"><div class="award-card hue-rose"></div></li>
+                  <li class="award" aria-hidden="true"><div class="award-card hue-violet"></div></li>
+                  <li class="award" aria-hidden="true"><div class="award-card hue-blue"></div></li>
+                  <li class="award" aria-hidden="true"><div class="award-card hue-cyan"></div></li>
+                </ul>
+              </div>
+              <!-- Column B -->
+              <div class="awards-mask">
+                <ul class="awards-stream reverse">
+                  <li class="award"><div class="award-card hue-amber" aria-label="Award 5"></div></li>
+                  <li class="award"><div class="award-card hue-emerald" aria-label="Award 6"></div></li>
+                  <li class="award"><div class="award-card hue-pink" aria-label="Award 7"></div></li>
+                  <li class="award" aria-hidden="true"><div class="award-card hue-amber"></div></li>
+                  <li class="award" aria-hidden="true"><div class="award-card hue-emerald"></div></li>
+                  <li class="award" aria-hidden="true"><div class="award-card hue-pink"></div></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- /Awards -->
+    </section>
+  </main>
+
+  <!-- Cursor-follow pill element -->
+  <div class="cursor-pill" id="cursorPill" role="presentation" aria-hidden="true">
+    <span class="txt">View</span>
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+
+  <footer class="container">
+    <div class="connect">
+      <div class="inner">
+        Let’s connect on
+        <a class="linkedin link-anim" href="https://www.linkedin.com/in/jesserego" target="_blank" rel="noopener">LinkedIn</a>
+        &nbsp;or, drop a message at
+        <a class="email link-anim" href="mailto:jesse.s.rego@gmail.com">jesse.s.rego@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/styles.css.js" defer></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
